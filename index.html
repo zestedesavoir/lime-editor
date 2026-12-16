@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Démo lime-editor</title>
+  <script type="module" src="/src/index.ts"></script>
+</head>
+<body>
+
+<form id="form">
+  <label for="message">Votre message</label>
+  <lime-editor>
+      <textarea id="message" name="text"># Bonjour
+
+Du **Markdown**.</textarea>
+  </lime-editor>
+  <button>Envoyer</button>
+</form>
+
+<pre><output id="sent" form="form"></output></pre>
+
+<script type="module">
+  document.getElementById('form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    document.getElementById('sent').textContent = new FormData(event.target).get('text');
+  });
+</script>
+
+</body>
+</html>

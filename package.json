@@ -1,0 +1,42 @@
+{
+  "name": "lime-editor",
+  "version": "0.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zestedesavoir/lime-editor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "BSD-3-Clause",
+  "bugs": {
+    "url": "https://github.com/zestedesavoir/lime-editor/issues"
+  },
+  "homepage": "https://github.com/zestedesavoir/lime-editor#readme",
+  "dependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-markdown": "^6.5.3",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.3"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./bundle": "./dist/bundle/lime-editor.bundle.js"
+  },
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite"
+  },
+  "files": [
+    "dist"
+  ]
+}
